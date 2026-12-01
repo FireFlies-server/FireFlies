@@ -1,10 +1,11 @@
+<img src="assets/logo FireFlies.png" width="100%">
+
 # ✨ FireFlies
 
 <div align="center">Brilhe conosco, seja um FireFly!
 
 Uma plataforma de entretenimento desenvolvida para Android e Windows.
 
-<img src="assets/README-banner.png" width="100%"></div>---
 
 # 📖 Sobre o projeto
 
